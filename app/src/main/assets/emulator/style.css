@@ -1,0 +1,415 @@
+/* ============================================================
+   小霸王游戏厅 - 游戏页样式
+   横屏全屏布局：画面居中，虚拟手柄叠加在左右两侧
+   ============================================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+    /* 关键：所有元素都关闭浏览器手势判定，
+       否则 Android WebView 会吞掉 pointerup，导致虚拟按键卡在按下状态 */
+    touch-action: none;
+    -ms-touch-action: none;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    touch-action: none;
+}
+
+/* 舞台：画面居中 */
+#stage {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+}
+
+/* 游戏画面：保持 4:3，像素风放大不模糊 */
+#screen {
+    height: 100%;
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    display: block;
+    background: #000;
+}
+
+/* 顶部工具条：半透明，几秒后淡出 */
+#toolbar {
+    position: fixed;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: rgba(20, 20, 26, 0.78);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+    z-index: 30;
+    transition: opacity 0.3s ease;
+}
+
+#toolbar.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+#toolbar button {
+    border: 0;
+    outline: 0;
+    background: rgba(255, 255, 255, 0.12);
+    color: #f2f2f5;
+    font-size: 13px;
+    line-height: 1;
+    padding: 8px 12px;
+    border-radius: 999px;
+    min-width: 44px;
+    transition: background 0.12s ease, transform 0.12s ease;
+}
+
+#toolbar button:active {
+    background: rgba(229, 57, 53, 0.85);
+    transform: scale(0.94);
+}
+
+/* 加载提示 */
+#loading {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 14px;
+    background: #000;
+    color: #b9b9c4;
+    font-size: 14px;
+    z-index: 40;
+    transition: opacity 0.35s ease;
+}
+
+#loading.done {
+    opacity: 0;
+    pointer-events: none;
+}
+
+#loading .ring {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 255, 0.16);
+    border-top-color: #e53935;
+    animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* ============================================================
+   左侧方向键：3x3 网格，只占上下左右四格
+   ============================================================ */
+#dpad {
+    position: fixed;
+    left: calc(14px + env(safe-area-inset-left, 0px));
+    /* 底部留出 20px，避开系统手势条，避免触摸被系统拦截 */
+    bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    display: grid;
+    grid-template-columns: repeat(3, 46px);
+    grid-template-rows: repeat(3, 46px);
+    z-index: 20;
+}
+
+#dpad .key {
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 15px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 2px 6px rgba(0, 0, 0, 0.35);
+    transition: transform 0.08s ease, background 0.08s ease;
+}
+
+#dpad .key.active {
+    background: rgba(229, 57, 53, 0.78);
+    border-color: rgba(255, 255, 255, 0.55);
+    transform: scale(0.92);
+    box-shadow: 0 0 14px rgba(229, 57, 53, 0.55);
+}
+
+#dpad .up    { grid-area: 1 / 2; }
+#dpad .left  { grid-area: 2 / 1; }
+#dpad .right { grid-area: 2 / 3; }
+#dpad .down  { grid-area: 3 / 2; }
+
+/* 中心留空，避免误触 */
+#dpad .center {
+    grid-area: 2 / 2;
+    background: transparent;
+    border: 0;
+}
+
+/* ============================================================
+   右侧 A/B 键
+   ============================================================ */
+#actionPad {
+    position: fixed;
+    right: calc(14px + env(safe-area-inset-right, 0px));
+    bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    display: flex;
+    align-items: flex-end;
+    gap: 14px;
+    z-index: 20;
+}
+
+#actionPad .round {
+    width: 66px;
+    height: 66px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 32% 26%, rgba(255, 255, 255, 0.20), rgba(255, 255, 255, 0.07));
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 18px;
+    font-weight: 500;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 3px 10px rgba(0, 0, 0, 0.45);
+    transition: transform 0.08s ease, background 0.08s ease;
+}
+
+#actionPad .round.active {
+    background: radial-gradient(circle at 32% 26%, rgba(255, 120, 110, 0.95), rgba(190, 30, 30, 0.95));
+    border-color: rgba(255, 255, 255, 0.6);
+    transform: scale(0.92);
+    box-shadow: 0 0 18px rgba(229, 57, 53, 0.6);
+}
+
+/* B 键比 A 键低一点，符合手柄手感 */
+#btnB {
+    transform: translateY(-18px);
+}
+
+/* Select / Start 小胶囊 */
+#metaPad {
+    position: fixed;
+    right: calc(18px + env(safe-area-inset-right, 0px));
+    bottom: calc(20px + env(safe-area-inset-bottom, 0px) + 92px);
+    display: flex;
+    gap: 10px;
+    z-index: 20;
+}
+
+#metaPad button {
+    border: 0;
+    outline: 0;
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 11px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    transition: transform 0.08s ease, background 0.08s ease;
+}
+
+#metaPad button.active {
+    background: rgba(229, 57, 53, 0.78);
+    color: #fff;
+    transform: scale(0.94);
+}
+
+/* 竖屏兜底：画面在上，手柄在下（正常不会用到，Activity 锁横屏） */
+@media (orientation: portrait) {
+    #screen {
+        height: auto;
+        width: 100%;
+        max-height: 62%;
+    }
+    #dpad {
+        grid-template-columns: repeat(3, 58px);
+        grid-template-rows: repeat(3, 58px);
+    }
+    #actionPad .round {
+        width: 76px;
+        height: 76px;
+    }
+}
+
+/* ============================================================
+   设置面板
+   ============================================================ */
+#settingsPanel {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(360px, 82vw);
+    padding: 18px;
+    border-radius: 18px;
+    background: rgba(22, 22, 28, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+    z-index: 60;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+#settingsPanel.hidden {
+    display: none;
+}
+
+.settings-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #f2f2f5;
+    text-align: center;
+}
+
+.settings-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #c8c8d0;
+    padding: 4px 2px;
+}
+
+.settings-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.settings-actions button,
+#btnCloseSettings {
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.07);
+    color: #e8e8ee;
+    font-size: 14px;
+    padding: 11px 14px;
+    border-radius: 12px;
+    transition: background 0.12s ease, transform 0.12s ease;
+}
+
+.settings-actions button:active,
+#btnCloseSettings:active {
+    background: rgba(255, 255, 255, 0.16);
+    transform: scale(0.98);
+}
+
+#btnCloseSettings.primary {
+    background: #E53935;
+    border-color: transparent;
+    color: #fff;
+    font-weight: 500;
+}
+
+/* 开关 */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 46px;
+    height: 26px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.switch .slider {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.16);
+    border-radius: 999px;
+    transition: background 0.2s ease;
+}
+
+.switch .slider::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: 3px;
+    top: 3px;
+    border-radius: 50%;
+    background: #fff;
+    transition: transform 0.2s ease;
+}
+
+.switch input:checked + .slider {
+    background: #E53935;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(20px);
+}
+
+/* 编辑模式：用虚线框标出可拖动的区域 */
+#dpad.editing,
+#actionPad.editing,
+#metaPad.editing {
+    outline: 1px dashed rgba(229, 57, 53, 0.9);
+    outline-offset: 6px;
+    border-radius: 12px;
+}
+
+#editHint {
+    position: fixed;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(229, 57, 53, 0.9);
+    color: #fff;
+    font-size: 12px;
+    z-index: 55;
+}
+
+#editHint.hidden {
+    display: none;
+}
+
+/* 轻提示 */
+#toast {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 12px 22px;
+    border-radius: 12px;
+    background: rgba(20, 20, 26, 0.92);
+    color: #fff;
+    font-size: 14px;
+    z-index: 70;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+    opacity: 1;
+}
+
+#toast.hidden {
+    opacity: 0;
+}

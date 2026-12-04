@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="format-detection" content="telephone=no">
+    <title>小霸王游戏厅</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 游戏画面 -->
+    <div id="stage">
+        <canvas id="screen" width="256" height="240"></canvas>
+    </div>
+
+    <!-- 顶部工具条 -->
+    <div id="toolbar">
+        <button id="btnPause" type="button">暂停</button>
+        <button id="btnRestart" type="button">重启</button>
+        <button id="btnSave" type="button">存档</button>
+        <button id="btnSound" type="button">声音开</button>
+        <button id="btnSettings" type="button">设置</button>
+        <button id="btnExit" type="button">返回</button>
+    </div>
+
+    <!-- 设置面板 -->
+    <div id="settingsPanel" class="hidden">
+        <div class="settings-title">手柄设置</div>
+
+        <div class="settings-row">
+            <span>按键震动</span>
+            <label class="switch">
+                <input type="checkbox" id="vibrateToggle">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div class="settings-actions">
+            <button id="btnEditLayout" type="button">调整按钮位置</button>
+            <button id="btnResetLayout" type="button">恢复默认位置</button>
+            <button id="btnClearSave" type="button">清除本游戏存档</button>
+        </div>
+
+        <button id="btnCloseSettings" type="button" class="primary">完成</button>
+    </div>
+
+    <!-- 编辑模式提示 -->
+    <div id="editHint" class="hidden">拖动按钮调整位置，完成后点「完成」</div>
+
+    <!-- 轻提示 -->
+    <div id="toast" class="hidden"></div>
+
+    <!-- 加载遮罩 -->
+    <div id="loading">
+        <div class="ring"></div>
+        <div id="loadingText">正在加载游戏…</div>
+    </div>
+
+    <!-- 左侧方向键（整块区域监听触摸，单指可搓斜方向） -->
+    <div id="dpad">
+        <div class="key up"    data-dir="up"    role="button">▲</div>
+        <div class="key left"  data-dir="left"  role="button">◀</div>
+        <div class="key center"></div>
+        <div class="key right" data-dir="right" role="button">▶</div>
+        <div class="key down"  data-dir="down"  role="button">▼</div>
+    </div>
+
+    <!-- 右侧 A/B -->
+    <div id="actionPad">
+        <div class="round" id="btnB" data-key="74" role="button">B</div>
+        <div class="round" id="btnA" data-key="75" role="button">A</div>
+    </div>
+
+    <!-- Select / Start -->
+    <div id="metaPad">
+        <button id="btnSelect" data-key="17" type="button">SELECT</button>
+        <button id="btnStart"  data-key="13" type="button">START</button>
+    </div>
+
+    <!-- JSNES 引擎核心（顺序不能乱：nes.js 实例化时会用到 Keyboard） -->
+    <script src="js/source/nes.js"></script>
+    <script src="js/source/utils.js"></script>
+    <script src="js/source/cpu.js"></script>
+    <script src="js/source/keyboard.js"></script>
+    <script src="js/source/mappers.js"></script>
+    <script src="js/source/papu.js"></script>
+    <script src="js/source/ppu.js"></script>
+    <script src="js/source/rom.js"></script>
+
+    <!-- 游戏页逻辑 -->
+    <script src="app.js"></script>
+</body>
+</html>

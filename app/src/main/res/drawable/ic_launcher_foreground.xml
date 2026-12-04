@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 图标前景：一个简化的红白机手柄 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 手柄机身 -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M30,42 h48 a12,12 0 0 1 12,12 v4 a12,12 0 0 1 -12,12 h-48 a12,12 0 0 1 -12,-12 v-4 a12,12 0 0 1 12,-12 z" />
+
+    <!-- 左侧十字键：横条 -->
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M31,54 h14 v5 h-14 z" />
+    <!-- 左侧十字键：竖条 -->
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M35.5,49.5 h5 v14 h-5 z" />
+
+    <!-- 右侧 B 键 -->
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M70,59 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- 右侧 A 键 -->
+    <path
+        android:fillColor="#C62828"
+        android:pathData="M79,52 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+
+    <!-- 中间 Select / Start 小方块 -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M49,60 h3 v3 h-3 z" />
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M55,60 h3 v3 h-3 z" />
+
+</vector>

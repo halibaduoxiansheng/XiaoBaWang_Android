@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 列表页主题：深色底，隐藏 ActionBar -->
+    <style name="Theme.XiaoBaWang" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0E0E12</item>
+        <item name="android:navigationBarColor">#0E0E12</item>
+        <item name="android:windowBackground">#0E0E12</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <!-- 游戏页主题：全屏沉浸，交给代码再设置一次系统栏行为 -->
+    <style name="Theme.XiaoBaWang.Fullscreen" parent="Theme.XiaoBaWang">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+
+</resources>

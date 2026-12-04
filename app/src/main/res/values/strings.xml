@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小霸王游戏厅</string>
+    <string name="search_hint">搜索游戏</string>
+    <string name="import_rom">导入 ROM</string>
+    <string name="empty_tip">还没有游戏，点右上角导入 .nes 文件</string>
+</resources>

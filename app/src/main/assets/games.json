@@ -1,0 +1,3834 @@
+[
+  {
+    "id": "g001",
+    "name": "1943",
+    "file": "roms/g001.nes",
+    "category": "射击",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g002",
+    "name": "AV麻将",
+    "file": "roms/g002.nes",
+    "category": "动作",
+    "mapper": 66,
+    "size": 98320
+  },
+  {
+    "id": "g003",
+    "name": "F1赛车",
+    "file": "roms/g003.nes",
+    "category": "体育",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g004",
+    "name": "FC原人",
+    "file": "roms/g004.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g005",
+    "name": "三只小猪",
+    "file": "roms/g005.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g006",
+    "name": "三目童子",
+    "file": "roms/g006.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g007",
+    "name": "中东战争",
+    "file": "roms/g007.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g008",
+    "name": "中华大仙",
+    "file": "roms/g008.nes",
+    "category": "射击",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g009",
+    "name": "中国象棋",
+    "file": "roms/g009.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g010",
+    "name": "人间兵器",
+    "file": "roms/g010.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 294928
+  },
+  {
+    "id": "g011",
+    "name": "企鹅梦物语",
+    "file": "roms/g011.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g012",
+    "name": "俄罗斯方块",
+    "file": "roms/g012.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g013",
+    "name": "充气狗",
+    "file": "roms/g013.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g014",
+    "name": "兵蜂",
+    "file": "roms/g014.nes",
+    "category": "射击",
+    "mapper": 3,
+    "size": 49168
+  },
+  {
+    "id": "g015",
+    "name": "冒险岛",
+    "file": "roms/g015.nes",
+    "category": "动作",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g016",
+    "name": "冒险岛4",
+    "file": "roms/g016.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g017",
+    "name": "功夫",
+    "file": "roms/g017.nes",
+    "category": "格斗",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g018",
+    "name": "加纳战机",
+    "file": "roms/g018.nes",
+    "category": "射击",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g019",
+    "name": "南京企鹅",
+    "file": "roms/g019.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g020",
+    "name": "双截龙2",
+    "file": "roms/g020.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g021",
+    "name": "双截龙3",
+    "file": "roms/g021.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g022",
+    "name": "古巴英雄",
+    "file": "roms/g022.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g023",
+    "name": "吃豆",
+    "file": "roms/g023.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g024",
+    "name": "唐老鸭梦冒险",
+    "file": "roms/g024.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g025",
+    "name": "唐老鸭梦冒险2",
+    "file": "roms/g025.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g026",
+    "name": "嘉蒂外传",
+    "file": "roms/g026.nes",
+    "category": "射击",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g027",
+    "name": "地底探险",
+    "file": "roms/g027.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g028",
+    "name": "坦克大战",
+    "file": "roms/g028.nes",
+    "category": "射击",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g029",
+    "name": "外星战将",
+    "file": "roms/g029.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g030",
+    "name": "小蜜蜂",
+    "file": "roms/g030.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g031",
+    "name": "彩虹岛",
+    "file": "roms/g031.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g032",
+    "name": "影子传说",
+    "file": "roms/g032.nes",
+    "category": "动作",
+    "mapper": 3,
+    "size": 49168
+  },
+  {
+    "id": "g033",
+    "name": "忍者神龟2",
+    "file": "roms/g033.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g035",
+    "name": "忍者蛙",
+    "file": "roms/g035.nes",
+    "category": "动作",
+    "mapper": 7,
+    "size": 262160
+  },
+  {
+    "id": "g036",
+    "name": "忍者龙剑传1",
+    "file": "roms/g036.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g037",
+    "name": "忍者龙剑传2",
+    "file": "roms/g037.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g038",
+    "name": "忍者龙剑传3",
+    "file": "roms/g038.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 344080
+  },
+  {
+    "id": "g039",
+    "name": "快乐猫",
+    "file": "roms/g039.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g040",
+    "name": "快打旋风",
+    "file": "roms/g040.nes",
+    "category": "格斗",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g041",
+    "name": "怪鸭历险",
+    "file": "roms/g041.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g042",
+    "name": "恶魔城",
+    "file": "roms/g042.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g043",
+    "name": "成龙之龙",
+    "file": "roms/g043.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g044",
+    "name": "成龙踢馆",
+    "file": "roms/g044.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g045",
+    "name": "打砖块",
+    "file": "roms/g045.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g046",
+    "name": "拆屋工",
+    "file": "roms/g046.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g047",
+    "name": "摩托车大赛",
+    "file": "roms/g047.nes",
+    "category": "体育",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g048",
+    "name": "敲冰块",
+    "file": "roms/g048.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g049",
+    "name": "最终任务",
+    "file": "roms/g049.nes",
+    "category": "射击",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g050",
+    "name": "未来战士",
+    "file": "roms/g050.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g051",
+    "name": "松鼠1",
+    "file": "roms/g051.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g052",
+    "name": "松鼠2",
+    "file": "roms/g052.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g053",
+    "name": "桌球",
+    "file": "roms/g053.nes",
+    "category": "益智",
+    "mapper": 4,
+    "size": 163856
+  },
+  {
+    "id": "g054",
+    "name": "洛克人",
+    "file": "roms/g054.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g055",
+    "name": "激龟快打",
+    "file": "roms/g055.nes",
+    "category": "格斗",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g056",
+    "name": "火之鸟",
+    "file": "roms/g056.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g057",
+    "name": "火箭车",
+    "file": "roms/g057.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g058",
+    "name": "炸弹人",
+    "file": "roms/g058.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g059",
+    "name": "热血格斗传说",
+    "file": "roms/g059.nes",
+    "category": "格斗",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g060",
+    "name": "热血足球3",
+    "file": "roms/g060.nes",
+    "category": "体育",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g061",
+    "name": "特救指令",
+    "file": "roms/g061.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g062",
+    "name": "究极虎",
+    "file": "roms/g062.nes",
+    "category": "射击",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g063",
+    "name": "绿色兵团",
+    "file": "roms/g063.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g064",
+    "name": "脱狱",
+    "file": "roms/g064.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g065",
+    "name": "脱狱2",
+    "file": "roms/g065.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g066",
+    "name": "荒野大镖客",
+    "file": "roms/g066.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g067",
+    "name": "菲力猫",
+    "file": "roms/g067.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g068",
+    "name": "西游记",
+    "file": "roms/g068.nes",
+    "category": "角色扮演",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g069",
+    "name": "赤影战士",
+    "file": "roms/g069.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g070",
+    "name": "赤色要塞",
+    "file": "roms/g070.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g071",
+    "name": "超级玛莉",
+    "file": "roms/g071.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g072",
+    "name": "超级魂斗罗",
+    "file": "roms/g072.nes",
+    "category": "射击",
+    "mapper": 4,
+    "size": 253968
+  },
+  {
+    "id": "g073",
+    "name": "越野机车",
+    "file": "roms/g073.nes",
+    "category": "体育",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g074",
+    "name": "踢王",
+    "file": "roms/g074.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g075",
+    "name": "顽皮狗",
+    "file": "roms/g075.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g076",
+    "name": "马戏团",
+    "file": "roms/g076.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g077",
+    "name": "魔鬼总动员",
+    "file": "roms/g077.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g078",
+    "name": "鳄鱼先生",
+    "file": "roms/g078.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g079",
+    "name": "鸟人战队",
+    "file": "roms/g079.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g080",
+    "name": "魂斗罗",
+    "file": "roms/g080.nes",
+    "category": "射击",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g081",
+    "name": "洛克人2",
+    "file": "roms/g081.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g082",
+    "name": "洛克人3",
+    "file": "roms/g082.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g083",
+    "name": "洛克人4",
+    "file": "roms/g083.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g084",
+    "name": "洛克人5",
+    "file": "roms/g084.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 540688
+  },
+  {
+    "id": "g085",
+    "name": "洛克人6",
+    "file": "roms/g085.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g086",
+    "name": "冒险岛2",
+    "file": "roms/g086.nes",
+    "category": "动作",
+    "mapper": 3,
+    "size": 65680
+  },
+  {
+    "id": "g087",
+    "name": "冒险岛3",
+    "file": "roms/g087.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 278544
+  },
+  {
+    "id": "g088",
+    "name": "恶魔城2",
+    "file": "roms/g088.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g089",
+    "name": "热血篮球",
+    "file": "roms/g089.nes",
+    "category": "体育",
+    "mapper": 4,
+    "size": 786464
+  },
+  {
+    "id": "g090",
+    "name": "热血物语",
+    "file": "roms/g090.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g091",
+    "name": "热血进行曲",
+    "file": "roms/g091.nes",
+    "category": "体育",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g092",
+    "name": "七宝奇谋",
+    "file": "roms/g092.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 49168
+  },
+  {
+    "id": "g093",
+    "name": "封神榜",
+    "file": "roms/g093.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 786448
+  },
+  {
+    "id": "g094",
+    "name": "大力工头",
+    "file": "roms/g094.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g095",
+    "name": "猫捉老鼠",
+    "file": "roms/g095.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g096",
+    "name": "南极大冒险",
+    "file": "roms/g096.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 32784
+  },
+  {
+    "id": "g097",
+    "name": "ROM 130",
+    "file": "roms/g097.nes",
+    "category": "其他",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g098",
+    "name": "阿尔戈斯战士",
+    "file": "roms/g098.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g099",
+    "name": "傲视天地",
+    "file": "roms/g099.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g100",
+    "name": "大力水手",
+    "file": "roms/g100.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g101",
+    "name": "大蜜蜂",
+    "file": "roms/g101.nes",
+    "category": "射击",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g102",
+    "name": "大眼蛙大冒险",
+    "file": "roms/g102.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g103",
+    "name": "大战略",
+    "file": "roms/g103.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g104",
+    "name": "弹射球",
+    "file": "roms/g104.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g105",
+    "name": "弹珠台",
+    "file": "roms/g105.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g106",
+    "name": "刀剑英雄传",
+    "file": "roms/g106.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g107",
+    "name": "导弹坦克",
+    "file": "roms/g107.nes",
+    "category": "射击",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g108",
+    "name": "盗帅",
+    "file": "roms/g108.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 65552
+  },
+  {
+    "id": "g109",
+    "name": "地道战",
+    "file": "roms/g109.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g110",
+    "name": "地狱极乐丸",
+    "file": "roms/g110.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g111",
+    "name": "第2次超级机器人大战",
+    "file": "roms/g111.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g112",
+    "name": "帝国风暴",
+    "file": "roms/g112.nes",
+    "category": "策略",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g113",
+    "name": "电视玛琍",
+    "file": "roms/g113.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g114",
+    "name": "东方传说 - 封印岛",
+    "file": "roms/g114.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g115",
+    "name": "东方的传说",
+    "file": "roms/g115.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 131088
+  },
+  {
+    "id": "g116",
+    "name": "东风",
+    "file": "roms/g116.nes",
+    "category": "益智",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g117",
+    "name": "东周列国志",
+    "file": "roms/g117.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g118",
+    "name": "动动脑2 - 国中英文",
+    "file": "roms/g118.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g119",
+    "name": "斗者的挽歌",
+    "file": "roms/g119.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g120",
+    "name": "斗智拼盘",
+    "file": "roms/g120.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g121",
+    "name": "哆啦A梦",
+    "file": "roms/g121.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g122",
+    "name": "包青天",
+    "file": "roms/g122.nes",
+    "category": "格斗",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g123",
+    "name": "恶魔城2 - 西蒙的任务",
+    "file": "roms/g123.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g124",
+    "name": "恶魔之剑",
+    "file": "roms/g124.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g125",
+    "name": "飞人战士",
+    "file": "roms/g125.nes",
+    "category": "射击",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g126",
+    "name": "愤怒的小鸟",
+    "file": "roms/g126.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g127",
+    "name": "封神榜 - 伏魔三太子",
+    "file": "roms/g127.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g128",
+    "name": "暴走淘金者2",
+    "file": "roms/g128.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g129",
+    "name": "疯狂鸡蛋仔",
+    "file": "roms/g129.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g130",
+    "name": "ROM 163",
+    "file": "roms/g130.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g131",
+    "name": "哥伦布传",
+    "file": "roms/g131.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g132",
+    "name": "暴走淘金者",
+    "file": "roms/g132.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g133",
+    "name": "公路赛车",
+    "file": "roms/g133.nes",
+    "category": "体育",
+    "mapper": 0,
+    "size": 65552
+  },
+  {
+    "id": "g134",
+    "name": "公路之星",
+    "file": "roms/g134.nes",
+    "category": "体育",
+    "mapper": 1,
+    "size": 131088
+  },
+  {
+    "id": "g135",
+    "name": "公路之星2",
+    "file": "roms/g135.nes",
+    "category": "体育",
+    "mapper": 4,
+    "size": 131088
+  },
+  {
+    "id": "g136",
+    "name": "古巴战士",
+    "file": "roms/g136.nes",
+    "category": "射击",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g137",
+    "name": "古墓丽影",
+    "file": "roms/g137.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g138",
+    "name": "怪物制造者1",
+    "file": "roms/g138.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g139",
+    "name": "怪物制造者2",
+    "file": "roms/g139.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g140",
+    "name": "光明之神",
+    "file": "roms/g140.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g141",
+    "name": "光之神话 - 天使岛传说",
+    "file": "roms/g141.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 131215
+  },
+  {
+    "id": "g142",
+    "name": "哈利传奇",
+    "file": "roms/g142.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g143",
+    "name": "汉堡包",
+    "file": "roms/g143.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g144",
+    "name": "核心危机",
+    "file": "roms/g144.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g145",
+    "name": "合金风暴",
+    "file": "roms/g145.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g146",
+    "name": "黑白棋",
+    "file": "roms/g146.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g147",
+    "name": "黑客",
+    "file": "roms/g147.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g148",
+    "name": "轰炸超人",
+    "file": "roms/g148.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 40976
+  },
+  {
+    "id": "g149",
+    "name": "轰炸超人II",
+    "file": "roms/g149.nes",
+    "category": "益智",
+    "mapper": 1,
+    "size": 131088
+  },
+  {
+    "id": "g150",
+    "name": "红巾特攻队",
+    "file": "roms/g150.nes",
+    "category": "射击",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g151",
+    "name": "红楼梦",
+    "file": "roms/g151.nes",
+    "category": "益智",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g152",
+    "name": "红问号",
+    "file": "roms/g152.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g153",
+    "name": "虎门硝烟",
+    "file": "roms/g153.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g154",
+    "name": "虎穴行动",
+    "file": "roms/g154.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 786464
+  },
+  {
+    "id": "g155",
+    "name": "花式九球",
+    "file": "roms/g155.nes",
+    "category": "体育",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g156",
+    "name": "变形战机Z",
+    "file": "roms/g156.nes",
+    "category": "射击",
+    "mapper": 3,
+    "size": 49168
+  },
+  {
+    "id": "g157",
+    "name": "魂斗罗力量",
+    "file": "roms/g157.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 278544
+  },
+  {
+    "id": "g158",
+    "name": "兵蜂3",
+    "file": "roms/g158.nes",
+    "category": "射击",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g159",
+    "name": "混沌世界",
+    "file": "roms/g159.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g160",
+    "name": "火箭飞车",
+    "file": "roms/g160.nes",
+    "category": "体育",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g161",
+    "name": "火龙",
+    "file": "roms/g161.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g162",
+    "name": "火鸟",
+    "file": "roms/g162.nes",
+    "category": "射击",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g163",
+    "name": "火焰使者",
+    "file": "roms/g163.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g164",
+    "name": "机甲战士",
+    "file": "roms/g164.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g165",
+    "name": "机器人大战",
+    "file": "roms/g165.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g166",
+    "name": "机器子战记",
+    "file": "roms/g166.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g167",
+    "name": "激龟格斗",
+    "file": "roms/g167.nes",
+    "category": "格斗",
+    "mapper": 4,
+    "size": 311312
+  },
+  {
+    "id": "g168",
+    "name": "加菲猫",
+    "file": "roms/g168.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g169",
+    "name": "甲A",
+    "file": "roms/g169.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 786448
+  },
+  {
+    "id": "g170",
+    "name": "假面的忍者 - 赤影",
+    "file": "roms/g170.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g171",
+    "name": "假面忍者 - 花丸",
+    "file": "roms/g171.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g172",
+    "name": "剑王",
+    "file": "roms/g172.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g173",
+    "name": "剑侠情缘",
+    "file": "roms/g173.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g174",
+    "name": "财神到",
+    "file": "roms/g174.nes",
+    "category": "益智",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g175",
+    "name": "街头格斗小子",
+    "file": "roms/g175.nes",
+    "category": "格斗",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g176",
+    "name": "金卡V5",
+    "file": "roms/g176.nes",
+    "category": "其他",
+    "mapper": 2,
+    "size": 1048592
+  },
+  {
+    "id": "g177",
+    "name": "金字塔PEC-686F学习卡",
+    "file": "roms/g177.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g178",
+    "name": "餐厅争夺战",
+    "file": "roms/g178.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g179",
+    "name": "金字塔PEC-9588学习卡",
+    "file": "roms/g179.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 32784
+  },
+  {
+    "id": "g180",
+    "name": "镜花缘",
+    "file": "roms/g180.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g181",
+    "name": "九七港京拉力赛车",
+    "file": "roms/g181.nes",
+    "category": "体育",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g182",
+    "name": "救火英雄",
+    "file": "roms/g182.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g183",
+    "name": "绝代英雄",
+    "file": "roms/g183.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g184",
+    "name": "卡拉OK演示",
+    "file": "roms/g184.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g185",
+    "name": "康体舞王",
+    "file": "roms/g185.nes",
+    "category": "其他",
+    "mapper": 7,
+    "size": 262160
+  },
+  {
+    "id": "g186",
+    "name": "空中魂斗罗",
+    "file": "roms/g186.nes",
+    "category": "射击",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g187",
+    "name": "空中魂斗罗 - 纽约行动",
+    "file": "roms/g187.nes",
+    "category": "射击",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g188",
+    "name": "茶茶丸之大冒险",
+    "file": "roms/g188.nes",
+    "category": "动作",
+    "mapper": 66,
+    "size": 65552
+  },
+  {
+    "id": "g189",
+    "name": "ROM 282",
+    "file": "roms/g189.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g190",
+    "name": "口袋怪兽 - 白玉版",
+    "file": "roms/g190.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g191",
+    "name": "口袋怪兽 - 绿叶版",
+    "file": "roms/g191.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g192",
+    "name": "口袋怪兽 - 水晶版",
+    "file": "roms/g192.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g193",
+    "name": "口袋怪兽 - 珍珠版",
+    "file": "roms/g193.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g194",
+    "name": "口袋怪兽 - 钻石版",
+    "file": "roms/g194.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g195",
+    "name": "口袋怪兽 - 翡翠版",
+    "file": "roms/g195.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g196",
+    "name": "口袋怪兽 绿 - 绿叶版",
+    "file": "roms/g196.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g197",
+    "name": "超惑星战记",
+    "file": "roms/g197.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g198",
+    "name": "口袋怪兽III",
+    "file": "roms/g198.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g199",
+    "name": "口袋怪兽II",
+    "file": "roms/g199.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048848
+  },
+  {
+    "id": "g200",
+    "name": "口袋里的魔鬼",
+    "file": "roms/g200.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g201",
+    "name": "口袋妖怪 - 绿叶版",
+    "file": "roms/g201.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g202",
+    "name": "阿拉丁",
+    "file": "roms/g202.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g203",
+    "name": "超级冲刺赛",
+    "file": "roms/g203.nes",
+    "category": "体育",
+    "mapper": 4,
+    "size": 131088
+  },
+  {
+    "id": "g204",
+    "name": "ROM 300",
+    "file": "roms/g204.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g205",
+    "name": "快打旋风3",
+    "file": "roms/g205.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g206",
+    "name": "快乐比奇III - 地球战士",
+    "file": "roms/g206.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g207",
+    "name": "赖皮狗",
+    "file": "roms/g207.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g208",
+    "name": "ROM 32",
+    "file": "roms/g208.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g209",
+    "name": "列车奇案",
+    "file": "roms/g209.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g210",
+    "name": "烈火92",
+    "file": "roms/g210.nes",
+    "category": "射击",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g211",
+    "name": "林则徐禁烟",
+    "file": "roms/g211.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g212",
+    "name": "灵界护法",
+    "file": "roms/g212.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g213",
+    "name": "超级魂2",
+    "file": "roms/g213.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g214",
+    "name": "龙魂",
+    "file": "roms/g214.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g215",
+    "name": "龙之谷",
+    "file": "roms/g215.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g216",
+    "name": "龙珠英雄",
+    "file": "roms/g216.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g217",
+    "name": "鹿鼎记",
+    "file": "roms/g217.nes",
+    "category": "角色扮演",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g218",
+    "name": "绿野仙踪",
+    "file": "roms/g218.nes",
+    "category": "动作",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g219",
+    "name": "乱世三国",
+    "file": "roms/g219.nes",
+    "category": "策略",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g220",
+    "name": "落日征战",
+    "file": "roms/g220.nes",
+    "category": "角色扮演",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g221",
+    "name": "洛克人2 - Dr.Wily之谜",
+    "file": "roms/g221.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g222",
+    "name": "洛克人3 - Dr.Wily的末日",
+    "file": "roms/g222.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g223",
+    "name": "洛克人4 - 新的野心",
+    "file": "roms/g223.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g224",
+    "name": "洛克人5 - 布鲁斯的圈套",
+    "file": "roms/g224.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 540688
+  },
+  {
+    "id": "g225",
+    "name": "洛克人6 - 史上最长的战斗",
+    "file": "roms/g225.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g226",
+    "name": "洛克人6 - 史上最大的战争",
+    "file": "roms/g226.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g227",
+    "name": "超级魂斗罗X",
+    "file": "roms/g227.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g228",
+    "name": "洛克人Exile",
+    "file": "roms/g228.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g229",
+    "name": "洛克人X",
+    "file": "roms/g229.nes",
+    "category": "益智",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g230",
+    "name": "麻雀",
+    "file": "roms/g230.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g231",
+    "name": "玛莉欧兄弟拆屋工",
+    "file": "roms/g231.nes",
+    "category": "动作",
+    "mapper": 3,
+    "size": 49168
+  },
+  {
+    "id": "g232",
+    "name": "玛莉医生",
+    "file": "roms/g232.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 49168
+  },
+  {
+    "id": "g233",
+    "name": "马步迷阵 & 趣味成语屋",
+    "file": "roms/g233.nes",
+    "category": "益智",
+    "mapper": 1,
+    "size": 65552
+  },
+  {
+    "id": "g234",
+    "name": "马里奥兄弟",
+    "file": "roms/g234.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g235",
+    "name": "马里奥医生",
+    "file": "roms/g235.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g236",
+    "name": "猫之狂欢",
+    "file": "roms/g236.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g237",
+    "name": "埃及",
+    "file": "roms/g237.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g238",
+    "name": "美猴王",
+    "file": "roms/g238.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g239",
+    "name": "梦幻 - 香帅传奇之血海飘零",
+    "file": "roms/g239.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g240",
+    "name": "梦幻仙境",
+    "file": "roms/g240.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g241",
+    "name": "梦企鹅物语",
+    "file": "roms/g241.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g242",
+    "name": "梦之勇士",
+    "file": "roms/g242.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 327696
+  },
+  {
+    "id": "g243",
+    "name": "迷魂车",
+    "file": "roms/g243.nes",
+    "category": "体育",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g244",
+    "name": "米老鼠",
+    "file": "roms/g244.nes",
+    "category": "动作",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g245",
+    "name": "摩艾君",
+    "file": "roms/g245.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g246",
+    "name": "魔城传说2",
+    "file": "roms/g246.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g247",
+    "name": "魔道劫",
+    "file": "roms/g247.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g248",
+    "name": "魔道士阴谋",
+    "file": "roms/g248.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g249",
+    "name": "魔法门之英雄无敌",
+    "file": "roms/g249.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g250",
+    "name": "魔法总动员",
+    "file": "roms/g250.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g251",
+    "name": "魔幻三国志",
+    "file": "roms/g251.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g252",
+    "name": "超级玛莉欧兄弟",
+    "file": "roms/g252.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g253",
+    "name": "魔神法师",
+    "file": "roms/g253.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g254",
+    "name": "魔神英雄传外传",
+    "file": "roms/g254.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g255",
+    "name": "魔塔",
+    "file": "roms/g255.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 163856
+  },
+  {
+    "id": "g256",
+    "name": "超级玛莉欧兄弟2",
+    "file": "roms/g256.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g257",
+    "name": "魔域英雄传",
+    "file": "roms/g257.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g258",
+    "name": "南极冒险",
+    "file": "roms/g258.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24720
+  },
+  {
+    "id": "g259",
+    "name": "内藤九段 - 将棋秘传",
+    "file": "roms/g259.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g260",
+    "name": "纽约大拳猫",
+    "file": "roms/g260.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g261",
+    "name": "ROM 45",
+    "file": "roms/g261.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g262",
+    "name": "欧陆之战",
+    "file": "roms/g262.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g263",
+    "name": "泡泡龙",
+    "file": "roms/g263.nes",
+    "category": "动作",
+    "mapper": 1,
+    "size": 188432
+  },
+  {
+    "id": "g264",
+    "name": "泡泡龙2",
+    "file": "roms/g264.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g265",
+    "name": "碰碰车",
+    "file": "roms/g265.nes",
+    "category": "动作",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g266",
+    "name": "霹雳神兵",
+    "file": "roms/g266.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g267",
+    "name": "皮卡丘Y2K",
+    "file": "roms/g267.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g268",
+    "name": "匹诺槽的复苏",
+    "file": "roms/g268.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g269",
+    "name": "扑克",
+    "file": "roms/g269.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 57360
+  },
+  {
+    "id": "g270",
+    "name": "扑克集锦",
+    "file": "roms/g270.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g271",
+    "name": "扑克精灵",
+    "file": "roms/g271.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 49168
+  },
+  {
+    "id": "g272",
+    "name": "菩故须苛战争",
+    "file": "roms/g272.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g273",
+    "name": "超级马里奥兄弟3",
+    "file": "roms/g273.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g274",
+    "name": "企鹅先生 - 冒险之旅",
+    "file": "roms/g274.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g275",
+    "name": "气球大战",
+    "file": "roms/g275.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g276",
+    "name": "前线大作战",
+    "file": "roms/g276.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g277",
+    "name": "趣味方块",
+    "file": "roms/g277.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g278",
+    "name": "拳霸4",
+    "file": "roms/g278.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g279",
+    "name": "热血高校躲避球部",
+    "file": "roms/g279.nes",
+    "category": "体育",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g280",
+    "name": "超级马里奥兄弟",
+    "file": "roms/g280.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 278544
+  },
+  {
+    "id": "g281",
+    "name": "爱的小屋",
+    "file": "roms/g281.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g282",
+    "name": "ROM 501",
+    "file": "roms/g282.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g283",
+    "name": "ROM 504",
+    "file": "roms/g283.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g284",
+    "name": "ROM 505",
+    "file": "roms/g284.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g285",
+    "name": "ROM 506",
+    "file": "roms/g285.nes",
+    "category": "其他",
+    "mapper": 2,
+    "size": 147472
+  },
+  {
+    "id": "g286",
+    "name": "ROM 507",
+    "file": "roms/g286.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g287",
+    "name": "ROM 508",
+    "file": "roms/g287.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g288",
+    "name": "ROM 509",
+    "file": "roms/g288.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 303120
+  },
+  {
+    "id": "g289",
+    "name": "ROM 510",
+    "file": "roms/g289.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 294928
+  },
+  {
+    "id": "g290",
+    "name": "ROM 511",
+    "file": "roms/g290.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g291",
+    "name": "ROM 512",
+    "file": "roms/g291.nes",
+    "category": "其他",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g292",
+    "name": "ROM 513",
+    "file": "roms/g292.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g293",
+    "name": "ROM 514",
+    "file": "roms/g293.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 32784
+  },
+  {
+    "id": "g294",
+    "name": "忍者龟2",
+    "file": "roms/g294.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g295",
+    "name": "忍者龟格斗",
+    "file": "roms/g295.nes",
+    "category": "格斗",
+    "mapper": 4,
+    "size": 294928
+  },
+  {
+    "id": "g296",
+    "name": "忍者龙剑传3 - 黄泉方舟",
+    "file": "roms/g296.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 335888
+  },
+  {
+    "id": "g297",
+    "name": "超级贪吃蛇",
+    "file": "roms/g297.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 57360
+  },
+  {
+    "id": "g298",
+    "name": "忍者龙剑传",
+    "file": "roms/g298.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 344080
+  },
+  {
+    "id": "g299",
+    "name": "忍者特训",
+    "file": "roms/g299.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g300",
+    "name": "超级铁板阵 - 加索布之谜",
+    "file": "roms/g300.nes",
+    "category": "射击",
+    "mapper": 4,
+    "size": 163856
+  },
+  {
+    "id": "g301",
+    "name": "荣誉勋章",
+    "file": "roms/g301.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g302",
+    "name": "塞尔达传说 - 幻想大陆海尔拉",
+    "file": "roms/g302.nes",
+    "category": "角色扮演",
+    "mapper": 1,
+    "size": 131088
+  },
+  {
+    "id": "g303",
+    "name": "塞外奇侠传",
+    "file": "roms/g303.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g304",
+    "name": "ROM 542",
+    "file": "roms/g304.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g305",
+    "name": "ROM 551",
+    "file": "roms/g305.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g306",
+    "name": "ROM 552",
+    "file": "roms/g306.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g307",
+    "name": "超级战魂",
+    "file": "roms/g307.nes",
+    "category": "动作",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g308",
+    "name": "ROM 561",
+    "file": "roms/g308.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g309",
+    "name": "ROM 562",
+    "file": "roms/g309.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g310",
+    "name": "ROM 564",
+    "file": "roms/g310.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g311",
+    "name": "ROM 565",
+    "file": "roms/g311.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g312",
+    "name": "ROM 566",
+    "file": "roms/g312.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g313",
+    "name": "ROM 569",
+    "file": "roms/g313.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 278544
+  },
+  {
+    "id": "g314",
+    "name": "ROM 570",
+    "file": "roms/g314.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g315",
+    "name": "ROM 571",
+    "file": "roms/g315.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g316",
+    "name": "ROM 572",
+    "file": "roms/g316.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 49168
+  },
+  {
+    "id": "g317",
+    "name": "超魔兽大战",
+    "file": "roms/g317.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g318",
+    "name": "ROM 586",
+    "file": "roms/g318.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g319",
+    "name": "ROM 587",
+    "file": "roms/g319.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g320",
+    "name": "ROM 588",
+    "file": "roms/g320.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g321",
+    "name": "超时空要塞",
+    "file": "roms/g321.nes",
+    "category": "射击",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g322",
+    "name": "ROM 594",
+    "file": "roms/g322.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g323",
+    "name": "超一流烟山杯围棋",
+    "file": "roms/g323.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g324",
+    "name": "ROM 604",
+    "file": "roms/g324.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g325",
+    "name": "ROM 605",
+    "file": "roms/g325.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g326",
+    "name": "ROM 606",
+    "file": "roms/g326.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g327",
+    "name": "ROM 609",
+    "file": "roms/g327.nes",
+    "category": "其他",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g328",
+    "name": "超越地平线",
+    "file": "roms/g328.nes",
+    "category": "射击",
+    "mapper": 4,
+    "size": 786464
+  },
+  {
+    "id": "g329",
+    "name": "ROM 613",
+    "file": "roms/g329.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 98320
+  },
+  {
+    "id": "g330",
+    "name": "ROM 628",
+    "file": "roms/g330.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g331",
+    "name": "ROM 629",
+    "file": "roms/g331.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g332",
+    "name": "成吉思汗",
+    "file": "roms/g332.nes",
+    "category": "策略",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g333",
+    "name": "ROM 630",
+    "file": "roms/g333.nes",
+    "category": "其他",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g334",
+    "name": "ROM 631",
+    "file": "roms/g334.nes",
+    "category": "其他",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g335",
+    "name": "ROM 634",
+    "file": "roms/g335.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g336",
+    "name": "ROM 635",
+    "file": "roms/g336.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g337",
+    "name": "ROM 636",
+    "file": "roms/g337.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g338",
+    "name": "ROM 641",
+    "file": "roms/g338.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g339",
+    "name": "ROM 643",
+    "file": "roms/g339.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 98320
+  },
+  {
+    "id": "g340",
+    "name": "ROM 644",
+    "file": "roms/g340.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g341",
+    "name": "ROM 646",
+    "file": "roms/g341.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 786464
+  },
+  {
+    "id": "g342",
+    "name": "ROM 648",
+    "file": "roms/g342.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g343",
+    "name": "ROM 649",
+    "file": "roms/g343.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g344",
+    "name": "ROM 651",
+    "file": "roms/g344.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g345",
+    "name": "太空射击战",
+    "file": "roms/g345.nes",
+    "category": "射击",
+    "mapper": 34,
+    "size": 1048592
+  },
+  {
+    "id": "g346",
+    "name": "太空战士5",
+    "file": "roms/g346.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g347",
+    "name": "坦克大战2008",
+    "file": "roms/g347.nes",
+    "category": "射击",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g348",
+    "name": "坦克大作战",
+    "file": "roms/g348.nes",
+    "category": "射击",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g349",
+    "name": "坦克风云",
+    "file": "roms/g349.nes",
+    "category": "射击",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g350",
+    "name": "ROM 666",
+    "file": "roms/g350.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g351",
+    "name": "ROM 667",
+    "file": "roms/g351.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g352",
+    "name": "ROM 668",
+    "file": "roms/g352.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g353",
+    "name": "ROM 669",
+    "file": "roms/g353.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g354",
+    "name": "吃豆小精灵",
+    "file": "roms/g354.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g355",
+    "name": "ROM 671",
+    "file": "roms/g355.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g356",
+    "name": "ROM 672",
+    "file": "roms/g356.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 49168
+  },
+  {
+    "id": "g357",
+    "name": "ROM 673",
+    "file": "roms/g357.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g358",
+    "name": "ROM 674",
+    "file": "roms/g358.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g359",
+    "name": "ROM 675",
+    "file": "roms/g359.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g360",
+    "name": "ROM 676",
+    "file": "roms/g360.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 131088
+  },
+  {
+    "id": "g361",
+    "name": "ROM 677",
+    "file": "roms/g361.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g362",
+    "name": "ROM 685",
+    "file": "roms/g362.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g363",
+    "name": "ROM 687",
+    "file": "roms/g363.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g364",
+    "name": "ROM 688",
+    "file": "roms/g364.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g365",
+    "name": "铁血战士",
+    "file": "roms/g365.nes",
+    "category": "射击",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g366",
+    "name": "偷看扑克",
+    "file": "roms/g366.nes",
+    "category": "益智",
+    "mapper": 3,
+    "size": 98320
+  },
+  {
+    "id": "g367",
+    "name": "ROM 693",
+    "file": "roms/g367.nes",
+    "category": "其他",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g368",
+    "name": "ROM 695",
+    "file": "roms/g368.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g369",
+    "name": "ROM 696",
+    "file": "roms/g369.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 196624
+  },
+  {
+    "id": "g370",
+    "name": "暗棋",
+    "file": "roms/g370.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g371",
+    "name": "ROM 700",
+    "file": "roms/g371.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g372",
+    "name": "ROM 701",
+    "file": "roms/g372.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g373",
+    "name": "ROM 705",
+    "file": "roms/g373.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 655376
+  },
+  {
+    "id": "g374",
+    "name": "ROM 706",
+    "file": "roms/g374.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 655376
+  },
+  {
+    "id": "g375",
+    "name": "ROM 707",
+    "file": "roms/g375.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 655376
+  },
+  {
+    "id": "g376",
+    "name": "ROM 708",
+    "file": "roms/g376.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 655376
+  },
+  {
+    "id": "g377",
+    "name": "ROM 710",
+    "file": "roms/g377.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g378",
+    "name": "ROM 711",
+    "file": "roms/g378.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g379",
+    "name": "ROM 712",
+    "file": "roms/g379.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g380",
+    "name": "ROM 713",
+    "file": "roms/g380.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 32784
+  },
+  {
+    "id": "g381",
+    "name": "ROM 714",
+    "file": "roms/g381.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g382",
+    "name": "ROM 715",
+    "file": "roms/g382.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g383",
+    "name": "ROM 716",
+    "file": "roms/g383.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g384",
+    "name": "ROM 717",
+    "file": "roms/g384.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 426000
+  },
+  {
+    "id": "g385",
+    "name": "ROM 718",
+    "file": "roms/g385.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 426000
+  },
+  {
+    "id": "g386",
+    "name": "ROM 719",
+    "file": "roms/g386.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g387",
+    "name": "ROM 724",
+    "file": "roms/g387.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g388",
+    "name": "ROM 725",
+    "file": "roms/g388.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 98320
+  },
+  {
+    "id": "g389",
+    "name": "ROM 729",
+    "file": "roms/g389.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g390",
+    "name": "ROM 730",
+    "file": "roms/g390.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g391",
+    "name": "ROM 732",
+    "file": "roms/g391.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g392",
+    "name": "ROM 733",
+    "file": "roms/g392.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g393",
+    "name": "ROM 737",
+    "file": "roms/g393.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g394",
+    "name": "ROM 738",
+    "file": "roms/g394.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g395",
+    "name": "ROM 739",
+    "file": "roms/g395.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g396",
+    "name": "ROM 740",
+    "file": "roms/g396.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g397",
+    "name": "ROM 741",
+    "file": "roms/g397.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g398",
+    "name": "ROM 746",
+    "file": "roms/g398.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g399",
+    "name": "ROM 747",
+    "file": "roms/g399.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g400",
+    "name": "ROM 748",
+    "file": "roms/g400.nes",
+    "category": "其他",
+    "mapper": 66,
+    "size": 81936
+  },
+  {
+    "id": "g401",
+    "name": "ROM 750",
+    "file": "roms/g401.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 294928
+  },
+  {
+    "id": "g402",
+    "name": "ROM 752",
+    "file": "roms/g402.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g403",
+    "name": "ROM 772",
+    "file": "roms/g403.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g404",
+    "name": "ROM 773",
+    "file": "roms/g404.nes",
+    "category": "其他",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g405",
+    "name": "ROM 774",
+    "file": "roms/g405.nes",
+    "category": "其他",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g406",
+    "name": "ROM 775",
+    "file": "roms/g406.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g407",
+    "name": "ROM 776",
+    "file": "roms/g407.nes",
+    "category": "其他",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g408",
+    "name": "ROM 779",
+    "file": "roms/g408.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g409",
+    "name": "ROM 780",
+    "file": "roms/g409.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g410",
+    "name": "ROM 784",
+    "file": "roms/g410.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g411",
+    "name": "ROM 785",
+    "file": "roms/g411.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g412",
+    "name": "ROM 786",
+    "file": "roms/g412.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g413",
+    "name": "ROM 787",
+    "file": "roms/g413.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g414",
+    "name": "ROM 788",
+    "file": "roms/g414.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g415",
+    "name": "ROM 790",
+    "file": "roms/g415.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g416",
+    "name": "ROM 792",
+    "file": "roms/g416.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 786448
+  },
+  {
+    "id": "g417",
+    "name": "ROM 793",
+    "file": "roms/g417.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g418",
+    "name": "ROM 794",
+    "file": "roms/g418.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g419",
+    "name": "ROM 796",
+    "file": "roms/g419.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g420",
+    "name": "ROM 797",
+    "file": "roms/g420.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g421",
+    "name": "ROM 798",
+    "file": "roms/g421.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g422",
+    "name": "ROM 799",
+    "file": "roms/g422.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g423",
+    "name": "ROM 807",
+    "file": "roms/g423.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g424",
+    "name": "ROM 808",
+    "file": "roms/g424.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 163856
+  },
+  {
+    "id": "g425",
+    "name": "ROM 809",
+    "file": "roms/g425.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 196624
+  },
+  {
+    "id": "g426",
+    "name": "锄大D",
+    "file": "roms/g426.nes",
+    "category": "益智",
+    "mapper": 4,
+    "size": 131088
+  },
+  {
+    "id": "g427",
+    "name": "ROM 810",
+    "file": "roms/g427.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 393232
+  },
+  {
+    "id": "g428",
+    "name": "ROM 811",
+    "file": "roms/g428.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g429",
+    "name": "ROM 812",
+    "file": "roms/g429.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g430",
+    "name": "ROM 813",
+    "file": "roms/g430.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g431",
+    "name": "ROM 814",
+    "file": "roms/g431.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g432",
+    "name": "ROM 819",
+    "file": "roms/g432.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 262160
+  },
+  {
+    "id": "g433",
+    "name": "ROM 820",
+    "file": "roms/g433.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g434",
+    "name": "ROM 821",
+    "file": "roms/g434.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g435",
+    "name": "ROM 823",
+    "file": "roms/g435.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g436",
+    "name": "ROM 824",
+    "file": "roms/g436.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 131088
+  },
+  {
+    "id": "g437",
+    "name": "楚汉争霸",
+    "file": "roms/g437.nes",
+    "category": "策略",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g438",
+    "name": "ROM 830",
+    "file": "roms/g438.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g439",
+    "name": "ROM 831",
+    "file": "roms/g439.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g440",
+    "name": "ROM 836",
+    "file": "roms/g440.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 81936
+  },
+  {
+    "id": "g441",
+    "name": "ROM 837",
+    "file": "roms/g441.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 49168
+  },
+  {
+    "id": "g442",
+    "name": "ROM 839",
+    "file": "roms/g442.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g443",
+    "name": "楚留香 - 香帅传奇之血海飘零",
+    "file": "roms/g443.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g444",
+    "name": "ROM 840",
+    "file": "roms/g444.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g445",
+    "name": "ROM 843",
+    "file": "roms/g445.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g446",
+    "name": "ROM 846",
+    "file": "roms/g446.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g447",
+    "name": "ROM 848",
+    "file": "roms/g447.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g448",
+    "name": "ROM 853",
+    "file": "roms/g448.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g449",
+    "name": "ROM 854",
+    "file": "roms/g449.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g450",
+    "name": "ROM 856",
+    "file": "roms/g450.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g451",
+    "name": "ROM 857",
+    "file": "roms/g451.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g452",
+    "name": "ROM 858",
+    "file": "roms/g452.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g453",
+    "name": "创世纪英雄",
+    "file": "roms/g453.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g454",
+    "name": "ROM 861",
+    "file": "roms/g454.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g455",
+    "name": "ROM 862",
+    "file": "roms/g455.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g456",
+    "name": "ROM 865",
+    "file": "roms/g456.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g457",
+    "name": "战国风云",
+    "file": "roms/g457.nes",
+    "category": "角色扮演",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g458",
+    "name": "打空气",
+    "file": "roms/g458.nes",
+    "category": "益智",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g459",
+    "name": "ROM 871",
+    "file": "roms/g459.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g460",
+    "name": "ROM 872",
+    "file": "roms/g460.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g461",
+    "name": "ROM 874",
+    "file": "roms/g461.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g462",
+    "name": "ROM 878",
+    "file": "roms/g462.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g463",
+    "name": "ROM 880",
+    "file": "roms/g463.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g464",
+    "name": "ROM 881",
+    "file": "roms/g464.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g465",
+    "name": "ROM 882",
+    "file": "roms/g465.nes",
+    "category": "其他",
+    "mapper": 3,
+    "size": 65552
+  },
+  {
+    "id": "g466",
+    "name": "ROM 884",
+    "file": "roms/g466.nes",
+    "category": "其他",
+    "mapper": 1,
+    "size": 262160
+  },
+  {
+    "id": "g467",
+    "name": "ROM 886",
+    "file": "roms/g467.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g468",
+    "name": "ROM 888",
+    "file": "roms/g468.nes",
+    "category": "其他",
+    "mapper": 0,
+    "size": 40976
+  },
+  {
+    "id": "g469",
+    "name": "ROM 889",
+    "file": "roms/g469.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g470",
+    "name": "ROM 894",
+    "file": "roms/g470.nes",
+    "category": "其他",
+    "mapper": 2,
+    "size": 131088
+  },
+  {
+    "id": "g471",
+    "name": "ROM 897",
+    "file": "roms/g471.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 524304
+  },
+  {
+    "id": "g472",
+    "name": "ROM 898",
+    "file": "roms/g472.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g473",
+    "name": "ROM 899",
+    "file": "roms/g473.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g474",
+    "name": "ROM 900",
+    "file": "roms/g474.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g475",
+    "name": "ROM 901",
+    "file": "roms/g475.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g476",
+    "name": "ROM 91",
+    "file": "roms/g476.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 1048592
+  },
+  {
+    "id": "g477",
+    "name": "大金刚3",
+    "file": "roms/g477.nes",
+    "category": "动作",
+    "mapper": 3,
+    "size": 49168
+  },
+  {
+    "id": "g478",
+    "name": "大金刚Jr",
+    "file": "roms/g478.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g479",
+    "name": "大金刚",
+    "file": "roms/g479.nes",
+    "category": "动作",
+    "mapper": 0,
+    "size": 24592
+  },
+  {
+    "id": "g480",
+    "name": "大力工头 阿源君",
+    "file": "roms/g480.nes",
+    "category": "其他",
+    "mapper": 4,
+    "size": 393232
+  }
+]
