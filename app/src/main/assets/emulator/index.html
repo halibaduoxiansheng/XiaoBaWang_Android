@@ -36,6 +36,15 @@
             </label>
         </div>
 
+        <!-- 方向键样式：四按钮与摇杆二选一，选择结果保存在 localStorage -->
+        <div class="settings-row">
+            <span>方向键样式</span>
+            <div class="segmented" id="dpadModeGroup">
+                <button type="button" data-mode="buttons" class="active">四按钮</button>
+                <button type="button" data-mode="stick">摇杆</button>
+            </div>
+        </div>
+
         <div class="settings-actions">
             <button id="btnEditLayout" type="button">调整按钮位置</button>
             <button id="btnResetLayout" type="button">恢复默认位置</button>
@@ -45,8 +54,9 @@
         <button id="btnCloseSettings" type="button" class="primary">完成</button>
     </div>
 
-    <!-- 编辑模式提示 -->
-    <div id="editHint" class="hidden">拖动按钮调整位置，完成后点「完成」</div>
+    <!-- 编辑模式提示与完成按钮 -->
+    <div id="editHint" class="hidden">拖动按钮调整位置，完成后点上方「完成」</div>
+    <button id="btnEditDone" type="button" class="hidden">完成</button>
 
     <!-- 轻提示 -->
     <div id="toast" class="hidden"></div>
@@ -64,6 +74,12 @@
         <div class="key center"></div>
         <div class="key right" data-dir="right" role="button">▶</div>
         <div class="key down"  data-dir="down"  role="button">▼</div>
+    </div>
+
+    <!-- 左侧摇杆：与四按钮二选一，由设置面板切换。
+         底座负责接收触摸，内部圆点跟随手指移动。 -->
+    <div id="stick" role="button" aria-label="虚拟摇杆">
+        <div id="stickKnob"></div>
     </div>
 
     <!-- 右侧 A/B -->

@@ -70,6 +70,12 @@ html, body {
     pointer-events: none;
 }
 
+/* 刚唤出的 220ms 内不接受点击：
+   否则同一次触摸抬手后合成的 click 会直接命中刚出现的按钮 */
+#toolbar.revealing {
+    pointer-events: none;
+}
+
 #toolbar button {
     border: 0;
     outline: 0;
@@ -168,6 +174,69 @@ html, body {
     border: 0;
 }
 
+/* 四按钮模式下隐藏摇杆 */
+#dpad.hidden {
+    display: none;
+}
+
+/* ============================================================
+   左侧摇杆：与四按钮二选一
+   底座固定尺寸，圆点用 transform 跟随手指，避免频繁触发布局
+   ============================================================ */
+#stick {
+    position: fixed;
+    left: calc(14px + env(safe-area-inset-left, 0px));
+    /* 与四按钮保持同一基线，切换样式时位置不跳变 */
+    bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    width: 138px;
+    height: 138px;
+    border-radius: 50%;
+    display: none;
+    /* 比方向键略高一层，避免被其他手柄区域挡住 */
+    z-index: 22;
+    -webkit-user-drag: none;
+    background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.10), rgba(255, 255, 255, 0.03) 70%);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.45), 0 3px 10px rgba(0, 0, 0, 0.35);
+    transition: border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+/* 只有摇杆模式才显示 */
+#stick.visible {
+    display: block;
+}
+
+/* 手指按住时给底座一圈红色反馈 */
+#stick.active {
+    border-color: rgba(229, 57, 53, 0.75);
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.45), 0 0 16px rgba(229, 57, 53, 0.35);
+}
+
+/* 摇杆头：用负 margin 做居中，transform 只负责位移 */
+#stickKnob {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 58px;
+    height: 58px;
+    margin-left: -29px;
+    margin-top: -29px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 34% 28%, rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.12) 60%, rgba(255, 255, 255, 0.06));
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 3px 10px rgba(0, 0, 0, 0.5);
+    /* 松手回中时有一点回弹动画；按住拖动时会被下面的规则关掉 */
+    transition: transform 0.12s ease-out;
+    will-change: transform;
+}
+
+/* 拖动过程中不要过渡，否则圆点会追不上手指 */
+#stick.active #stickKnob {
+    transition: none;
+    background: radial-gradient(circle at 34% 28%, rgba(255, 120, 110, 0.95), rgba(190, 30, 30, 0.95));
+    border-color: rgba(255, 255, 255, 0.55);
+}
+
 /* ============================================================
    右侧 A/B 键
    ============================================================ */
@@ -249,6 +318,10 @@ html, body {
         grid-template-columns: repeat(3, 58px);
         grid-template-rows: repeat(3, 58px);
     }
+    #stick {
+        width: 174px;
+        height: 174px;
+    }
     #actionPad .round {
         width: 76px;
         height: 76px;
@@ -293,6 +366,32 @@ html, body {
     font-size: 14px;
     color: #c8c8d0;
     padding: 4px 2px;
+}
+
+/* 分段选择器：用于「四按钮 / 摇杆」这类二选一设置 */
+.segmented {
+    display: flex;
+    gap: 4px;
+    padding: 3px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.segmented button {
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 12px;
+    line-height: 1;
+    padding: 7px 12px;
+    border-radius: 8px;
+    transition: background 0.12s ease, color 0.12s ease;
+}
+
+.segmented button.active {
+    background: #E53935;
+    color: #fff;
 }
 
 .settings-actions {
@@ -369,6 +468,7 @@ html, body {
 
 /* 编辑模式：用虚线框标出可拖动的区域 */
 #dpad.editing,
+#stick.editing,
 #actionPad.editing,
 #metaPad.editing {
     outline: 1px dashed rgba(229, 57, 53, 0.9);
@@ -390,6 +490,26 @@ html, body {
 }
 
 #editHint.hidden {
+    display: none;
+}
+
+/* 编辑模式的「完成」按钮：设置面板此时已隐藏，必须留一个出口 */
+#btnEditDone {
+    position: fixed;
+    top: calc(12px + env(safe-area-inset-top, 0px));
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 56;
+    padding: 9px 24px;
+    border: 0;
+    border-radius: 999px;
+    background: #E53935;
+    color: #fff;
+    font-size: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+}
+
+#btnEditDone.hidden {
     display: none;
 }
 

@@ -17,6 +17,7 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
 import androidx.webkit.WebViewAssetLoader
 import androidx.webkit.WebViewClientCompat
+import com.harley.xiaobawang.data.ControlSettingsRepository
 import com.harley.xiaobawang.data.GameItem
 import com.harley.xiaobawang.data.PlayTimeRepository
 import com.harley.xiaobawang.data.SaveStateRepository
@@ -213,6 +214,26 @@ class GameActivity : ComponentActivity() {
         @JavascriptInterface
         fun clearSave() {
             SaveStateRepository.clear(this@GameActivity, gameId)
+        }
+
+        /**
+         * 读取主界面配置的手柄设置。
+         *
+         * @return 设置 JSON，包含 dpadMode / vibrate / layout
+         */
+        @JavascriptInterface
+        fun getControlSettings(): String {
+            return ControlSettingsRepository.toJson(this@GameActivity)
+        }
+
+        /**
+         * 保存游戏页里修改的手柄设置，回主界面后仍然生效。
+         *
+         * @param json 网页层序列化的设置 JSON
+         */
+        @JavascriptInterface
+        fun saveControlSettings(json: String) {
+            ControlSettingsRepository.updateFromJson(this@GameActivity, json)
         }
 
         /**

@@ -13,11 +13,15 @@
     // ---------- DOM ----------
     var canvas = document.getElementById('screen');
     var ctx = canvas.getContext('2d');
+    var stage = document.getElementById('stage');
     var loading = document.getElementById('loading');
     var loadingText = document.getElementById('loadingText');
     var loadingRing = loading.querySelector('.ring');
     var toolbar = document.getElementById('toolbar');
     var dpad = document.getElementById('dpad');
+    var stick = document.getElementById('stick');
+    var stickKnob = document.getElementById('stickKnob');
+    var dpadModeGroup = document.getElementById('dpadModeGroup');
     var btnA = document.getElementById('btnA');
     var btnB = document.getElementById('btnB');
     var btnSelect = document.getElementById('btnSelect');
@@ -31,6 +35,7 @@
     var settingsPanel = document.getElementById('settingsPanel');
     var vibrateToggle = document.getElementById('vibrateToggle');
     var btnEditLayout = document.getElementById('btnEditLayout');
+    var btnEditDone = document.getElementById('btnEditDone');
     var btnResetLayout = document.getElementById('btnResetLayout');
     var btnClearSave = document.getElementById('btnClearSave');
     var btnCloseSettings = document.getElementById('btnCloseSettings');
@@ -45,10 +50,19 @@
     var audioEnabled = true;
     var running = false;
     var toolbarTimer = null;
+    var toolbarRevealTimer = null;
     var toastTimer = null;
 
     /** 是否开启按键震动，默认开启，可通过设置面板关闭 */
     var vibrateEnabled = localStorage.getItem('xbw_vibrate') !== '0';
+
+    /**
+     * 左侧方向键样式。
+     * - 'buttons'：原来的四按钮（默认，保持老用户习惯）
+     * - 'stick'：单个可拖动摇杆
+     * 选择结果保存在 localStorage，下次进入游戏仍然生效。
+     */
+    var dpadMode = localStorage.getItem('xbw_dpad_mode') === 'stick' ? 'stick' : 'buttons';
 
     /** 是否处于「调整按钮位置」模式 */
     var editing = false;
@@ -63,11 +77,28 @@
     /**
      * 从 localStorage 读取手柄布局偏移。
      *
+     * 新版本存的是相对屏幕宽高的比例（0.05 表示 5%），
+     * 这样主界面预览和游戏内位置可以共用同一套数据。
+     * 旧版本存的是像素值，这里按当前视口尺寸自动换算成比例。
+     *
      * @returns {Object} 形如 { dpad: {x, y}, actionPad: {x, y} } 的对象
      */
     function loadLayout() {
         try {
-            return JSON.parse(localStorage.getItem('xbw_layout') || '{}');
+            var raw = JSON.parse(localStorage.getItem('xbw_layout') || '{}');
+            var migrated = {};
+            var keys = Object.keys(raw);
+            for (var i = 0; i < keys.length; i++) {
+                var key = keys[i];
+                var value = raw[key];
+                if (!value) continue;
+                // 旧数据是像素，绝对值通常大于 1；新数据是 -1~1 的比例
+                migrated[key] = {
+                    x: Math.abs(value.x) > 1 ? value.x / window.innerWidth : value.x,
+                    y: Math.abs(value.y) > 1 ? value.y / window.innerHeight : value.y
+                };
+            }
+            return migrated;
         } catch (e) {
             return {};
         }
@@ -85,15 +116,62 @@
     }
 
     /**
-     * 把布局偏移应用到三个手柄区域。
+     * 把当前手柄设置写回原生层（SharedPreferences）。
+     *
+     * 主界面和游戏页共用这一份设置：在游戏里改了方向键样式、震动或位置，
+     * 回到主界面再打开设置时能看到同样的值。
+     */
+    function persistSettings() {
+        if (!window.AndroidBridge || !window.AndroidBridge.saveControlSettings) return;
+        try {
+            window.AndroidBridge.saveControlSettings(JSON.stringify({
+                dpadMode: dpadMode,
+                vibrate: vibrateEnabled,
+                layout: layout
+            }));
+        } catch (e) {
+            // 原生层不可用时只保留 localStorage，不影响本次游戏
+        }
+    }
+
+    /**
+     * 从原生层读取主界面配置的手柄设置。
+     *
+     * @returns {Object|null} 形如 { dpadMode, vibrate, layout } 的对象；读取失败返回 null
+     */
+    function loadNativeSettings() {
+        if (!window.AndroidBridge || !window.AndroidBridge.getControlSettings) return null;
+        try {
+            var json = window.AndroidBridge.getControlSettings();
+            return json ? JSON.parse(json) : null;
+        } catch (e) {
+            return null;
+        }
+    }
+
+    /**
+     * 把布局偏移应用到各个手柄区域。
+     *
+     * 四按钮（#dpad）和摇杆（#stick）共用同一个布局键 'dpad'，
+     * 这样在设置里切换样式时，手柄位置不会突然跳回默认值。
+     * 每个元素形如 [DOM id, layout 键名]。
      */
     function applyLayout() {
-        ['dpad', 'actionPad', 'metaPad'].forEach(function (id) {
-            var el = document.getElementById(id);
-            if (!el) return;
-            var offset = layout[id] || { x: 0, y: 0 };
-            el.style.transform = 'translate(' + offset.x + 'px,' + offset.y + 'px)';
-        });
+        var targets = [
+            ['dpad', 'dpad'],
+            ['stick', 'dpad'],
+            ['actionPad', 'actionPad'],
+            ['metaPad', 'metaPad']
+        ];
+        for (var i = 0; i < targets.length; i++) {
+            var el = document.getElementById(targets[i][0]);
+            if (!el) continue;
+            var offset = layout[targets[i][1]] || { x: 0, y: 0 };
+            // 比例 → 当前视口像素，横竖屏切换后位置仍然正确
+            var tx = offset.x * window.innerWidth;
+            var ty = offset.y * window.innerHeight;
+            el.style.transform = 'translate(' + tx + 'px,' + ty + 'px)';
+        }
     }
 
     /**
@@ -504,6 +582,148 @@
 
     dpad.addEventListener('pointercancel', releaseDpad);
 
+    // ---------- 摇杆：单指拖动，支持八方向 ----------
+    /** 当前按在摇杆上的触点 id，null 表示没有手指按住 */
+    var stickTouchId = null;
+
+    /** 当前按在摇杆上的指针 id，用于 pointer 通道 */
+    var stickPointerId = null;
+
+    /** 摇杆底座矩形，touchstart 时缓存一次，拖动过程中不再反复读取布局 */
+    var stickRect = null;
+
+    /** 摇杆头允许移动的最大半径（像素），由底座和摇杆头尺寸算出 */
+    var stickMaxTravel = 0;
+
+    /**
+     * 根据手指坐标更新摇杆头位置和方向状态。
+     *
+     * 计算方式：以底座中心为原点，手指相对中心的偏移量即方向向量。
+     * 偏移超过死区才触发对应方向，因此可以同时按下两个方向（斜向移动）。
+     * 摇杆头的视觉位移会被限制在底座范围内，避免拖出圆圈。
+     *
+     * @param {number} clientX 触摸点相对视口的 X 坐标
+     * @param {number} clientY 触摸点相对视口的 Y 坐标
+     */
+    function updateStickFromPoint(clientX, clientY) {
+        if (!stickRect) return;
+
+        var cx = stickRect.left + stickRect.width / 2;
+        var cy = stickRect.top + stickRect.height / 2;
+        var dx = clientX - cx;
+        var dy = clientY - cy;
+        var distance = Math.sqrt(dx * dx + dy * dy);
+        var maxTravel = stickMaxTravel || 1;
+
+        // 摇杆头跟随手指，超出最大半径时按比例缩回边缘
+        var visualX = dx;
+        var visualY = dy;
+        if (distance > maxTravel) {
+            visualX = dx / distance * maxTravel;
+            visualY = dy / distance * maxTravel;
+        }
+        stickKnob.style.transform = 'translate(' + Math.round(visualX) + 'px,' + Math.round(visualY) + 'px)';
+
+        // 死区：手指在中心附近轻微晃动时不触发方向，避免角色自己抖
+        var dead = Math.max(10, maxTravel * 0.22);
+        setDirection({
+            up: dy < -dead,
+            down: dy > dead,
+            left: dx < -dead,
+            right: dx > dead
+        });
+    }
+
+    /**
+     * 松开摇杆：清空四个方向，并让摇杆头回到中心。
+     */
+    function releaseStick() {
+        stickTouchId = null;
+        stickPointerId = null;
+        stick.classList.remove('active');
+        if (stickKnob) {
+            stickKnob.style.transform = 'translate(0px,0px)';
+        }
+        setDirection({ up: false, down: false, left: false, right: false });
+    }
+
+    /**
+     * 记录摇杆底座的尺寸信息。
+     * 每次按下时重新计算，兼容横竖屏切换和不同分辨率。
+     */
+    function measureStick() {
+        stickRect = stick.getBoundingClientRect();
+        stickMaxTravel = Math.max(12, (stickRect.width - stickKnob.offsetWidth) / 2 - 4);
+    }
+
+    // 摇杆：触摸通道（移动端主路径）
+    stick.addEventListener('touchstart', function (event) {
+        if (editing) return;
+        event.preventDefault();
+        ensureAudio();
+        measureStick();
+        var touch = event.changedTouches[0];
+        stickTouchId = touch.identifier;
+        stick.classList.add('active');
+        updateStickFromPoint(touch.clientX, touch.clientY);
+    }, { passive: false });
+
+    stick.addEventListener('touchmove', function (event) {
+        event.preventDefault();
+        for (var i = 0; i < event.changedTouches.length; i++) {
+            var touch = event.changedTouches[i];
+            if (touch.identifier === stickTouchId) {
+                updateStickFromPoint(touch.clientX, touch.clientY);
+            }
+        }
+    }, { passive: false });
+
+    stick.addEventListener('touchend', function (event) {
+        for (var i = 0; i < event.changedTouches.length; i++) {
+            if (event.changedTouches[i].identifier === stickTouchId) {
+                releaseStick();
+                return;
+            }
+        }
+    });
+
+    stick.addEventListener('touchcancel', releaseStick);
+
+    // 摇杆：pointer 通道。
+    // 触摸设备上 touch 与 pointer 会同时到达，这里不再排除 touch：
+    // 两条通道都更新同一个方向状态，任意一条事件被 WebView 吞掉时另一条仍能工作。
+    stick.addEventListener('pointerdown', function (event) {
+        if (editing) return;
+        event.preventDefault();
+        ensureAudio();
+        measureStick();
+        stickPointerId = event.pointerId;
+        try {
+            // 捕获指针，手指拖出底座范围后仍能收到 move/up
+            stick.setPointerCapture(event.pointerId);
+        } catch (e) {
+            // 部分旧 WebView 不支持指针捕获，忽略即可，touch 通道会兜底
+        }
+        stick.classList.add('active');
+        updateStickFromPoint(event.clientX, event.clientY);
+    });
+
+    stick.addEventListener('pointermove', function (event) {
+        if (event.pointerId !== stickPointerId) return;
+        event.preventDefault();
+        updateStickFromPoint(event.clientX, event.clientY);
+    });
+
+    stick.addEventListener('pointerup', function (event) {
+        if (event.pointerId !== stickPointerId) return;
+        releaseStick();
+    });
+
+    stick.addEventListener('pointercancel', function (event) {
+        if (event.pointerId !== stickPointerId) return;
+        releaseStick();
+    });
+
     // ---------- 单个按钮 ----------
     /**
      * 给按钮绑定「按住生效、松开释放」的行为。
@@ -589,10 +809,16 @@
      */
     function enterEditMode() {
         editing = true;
+        // 进入编辑模式前先松开方向，避免按键状态卡在按下
+        releaseDpad();
+        releaseStick();
+        // 四按钮和摇杆都加上编辑框，当前显示哪个由模式决定
         dpad.classList.add('editing');
+        stick.classList.add('editing');
         actionPad.classList.add('editing');
         metaPad.classList.add('editing');
         editHint.classList.remove('hidden');
+        btnEditDone.classList.remove('hidden');
         toolbar.classList.add('hidden');
         toast('拖动按钮调整位置');
     }
@@ -604,10 +830,13 @@
         if (!editing) return;
         editing = false;
         dpad.classList.remove('editing');
+        stick.classList.remove('editing');
         actionPad.classList.remove('editing');
         metaPad.classList.remove('editing');
         editHint.classList.add('hidden');
+        btnEditDone.classList.add('hidden');
         saveLayout();
+        persistSettings();
     }
 
     /**
@@ -641,9 +870,12 @@
             event.preventDefault();
             event.stopPropagation();
             var touch = event.changedTouches[0];
+            // 位移换算成屏幕比例，并限制在 ±45% 内，避免把按钮拖到屏幕外找不回来
             layout[key] = {
-                x: Math.round(baseX + (touch.clientX - startX)),
-                y: Math.round(baseY + (touch.clientY - startY))
+                x: Math.max(-0.45, Math.min(0.45,
+                    baseX + (touch.clientX - startX) / window.innerWidth)),
+                y: Math.max(-0.45, Math.min(0.45,
+                    baseY + (touch.clientY - startY) / window.innerHeight))
             };
             applyLayout();
         }, { passive: false });
@@ -654,20 +886,78 @@
             event.stopPropagation();
             dragging = false;
             saveLayout();
+            persistSettings();
         }, { passive: false });
     }
 
     bindDrag(dpad, 'dpad');
+    // 摇杆与四按钮共用 'dpad' 布局键，拖动哪一个都会同步位置
+    bindDrag(stick, 'dpad');
     bindDrag(actionPad, 'actionPad');
     bindDrag(metaPad, 'metaPad');
 
     // 页面加载时恢复上次保存的布局
     applyLayout();
 
+    /**
+     * 应用左侧方向键样式，并同步设置面板的选中状态。
+     *
+     * @param {string} mode 目标样式，'buttons' 表示四按钮，'stick' 表示摇杆
+     * @param {boolean} silent 为 true 时不弹出提示（初始化时使用）
+     */
+    function setDpadMode(mode, silent) {
+        if (mode !== 'buttons' && mode !== 'stick') return;
+
+        dpadMode = mode;
+        try {
+            localStorage.setItem('xbw_dpad_mode', mode);
+        } catch (e) {
+            // 存储不可用时只影响下次启动，不影响本次切换
+        }
+
+        // 切换前先松开所有方向，防止按键状态卡在「按下」
+        releaseDpad();
+        releaseStick();
+
+        dpad.classList.toggle('hidden', mode !== 'buttons');
+        stick.classList.toggle('visible', mode === 'stick');
+
+        var buttons = dpadModeGroup.querySelectorAll('button');
+        for (var i = 0; i < buttons.length; i++) {
+            buttons[i].classList.toggle('active', buttons[i].getAttribute('data-mode') === mode);
+        }
+
+        if (!silent) {
+            persistSettings();
+            toast(mode === 'stick' ? '已切换为摇杆' : '已切换为四按钮');
+        }
+    }
+
+    // 优先使用主界面保存的原生设置；没有则沿用 localStorage
+    (function applyNativeSettings() {
+        var settings = loadNativeSettings();
+        if (!settings) return;
+        if (settings.dpadMode === 'stick' || settings.dpadMode === 'buttons') {
+            dpadMode = settings.dpadMode;
+        }
+        if (typeof settings.vibrate === 'boolean') {
+            vibrateEnabled = settings.vibrate;
+        }
+        if (settings.layout && typeof settings.layout === 'object') {
+            layout = settings.layout;
+        }
+        applyLayout();
+    })();
+
+    // 初始化方向键样式：默认四按钮，老用户升级后手感不变
+    setDpadMode(dpadMode, true);
+
     btnSettings.addEventListener('click', function () {
         settingsPanel.classList.remove('hidden');
         toolbar.classList.add('hidden');
         vibrateToggle.checked = vibrateEnabled;
+        // 同步方向键样式的选中状态，避免 localStorage 被外部改动后 UI 不一致
+        setDpadMode(dpadMode, true);
     });
 
     btnCloseSettings.addEventListener('click', function () {
@@ -679,7 +969,22 @@
     vibrateToggle.addEventListener('change', function () {
         vibrateEnabled = vibrateToggle.checked;
         localStorage.setItem('xbw_vibrate', vibrateEnabled ? '1' : '0');
+        persistSettings();
         if (vibrateEnabled) vibrate();
+    });
+
+    // 方向键样式切换：事件委托到分组容器，点击「四按钮」或「摇杆」立即生效
+    dpadModeGroup.addEventListener('click', function (event) {
+        var target = event.target;
+        // 从点击位置向上找到按钮本身，点到按钮内文字也能正确识别
+        while (target && target !== dpadModeGroup && target.tagName !== 'BUTTON') {
+            target = target.parentNode;
+        }
+        if (!target || target === dpadModeGroup) return;
+
+        var mode = target.getAttribute('data-mode');
+        if (!mode || mode === dpadMode) return;
+        setDpadMode(mode, false);
     });
 
     btnEditLayout.addEventListener('click', function () {
@@ -687,10 +992,18 @@
         enterEditMode();
     });
 
+    // 编辑模式下的唯一出口：保存布局并回到游戏
+    btnEditDone.addEventListener('click', function () {
+        exitEditMode();
+        showToolbar();
+        toast('位置已保存');
+    });
+
     btnResetLayout.addEventListener('click', function () {
         layout = {};
         saveLayout();
         applyLayout();
+        persistSettings();
         toast('已恢复默认位置');
     });
 
@@ -718,6 +1031,18 @@
     // ============================================================
     function showToolbar() {
         toolbar.classList.remove('hidden');
+
+        // 唤出后的短暂保护期：这段时间内工具条不接收点击。
+        // 原因：touchend 唤出工具条后，浏览器还会补一个 click，
+        // 如果按钮已经出现，同一次触摸就会直接点到按钮。
+        toolbar.classList.add('revealing');
+        if (toolbarRevealTimer) {
+            clearTimeout(toolbarRevealTimer);
+        }
+        toolbarRevealTimer = setTimeout(function () {
+            toolbar.classList.remove('revealing');
+        }, 220);
+
         scheduleToolbarHide();
     }
 
@@ -725,21 +1050,34 @@
         if (toolbarTimer) {
             clearTimeout(toolbarTimer);
         }
+        // 5 秒足够看清并点到按钮；每次点画面都会重新计时
         toolbarTimer = setTimeout(function () {
             toolbar.classList.add('hidden');
-        }, 4000);
+        }, 5000);
     }
 
-    // 双击画面重新唤出工具条
-    var lastTapTime = 0;
-    canvas.addEventListener('pointerdown', function (event) {
+    // 单击画面（包括画面两侧的黑边）唤出工具条。
+    // 注意：必须在「抬手」时才显示，不能在按下时就显示。
+    // 否则工具条会在手指还没抬起时出现在按钮位置，同一次点击会直接
+    // 命中刚出现的按钮，造成「第一次触碰就误点」的问题。
+    stage.addEventListener('pointerup', function () {
         ensureAudio();
-        var now = Date.now();
-        if (now - lastTapTime < 320) {
-            showToolbar();
-        }
-        lastTapTime = now;
+        showToolbar();
     });
+
+    // 部分 WebView 版本对 pointer 事件支持不完整，touch 再兜一层
+    stage.addEventListener('touchend', function () {
+        ensureAudio();
+        showToolbar();
+    }, { passive: true });
+
+    // 手指按在工具条上时先不要自动隐藏，避免点按钮的瞬间工具条消失
+    toolbar.addEventListener('pointerdown', function () {
+        if (toolbarTimer) {
+            clearTimeout(toolbarTimer);
+        }
+    });
+    toolbar.addEventListener('pointerup', scheduleToolbarHide);
 
     btnPause.addEventListener('click', function () {
         if (!nes) return;

@@ -3,6 +3,7 @@ package com.harley.xiaobawang.ui
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
@@ -34,6 +35,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.BarChart
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.SportsEsports
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilterChipDefaults
@@ -80,6 +82,9 @@ import kotlin.math.roundToInt
  * @param recentIds 最近玩过的游戏 id，按时间倒序
  * @param onGameClick 点击某个游戏时的回调
  * @param onImportClick 点击导入按钮时的回调
+ * @param onStatsClick 点击统计按钮时的回调
+ * @param onSettingsClick 点击手柄设置按钮时的回调
+ * @param onRecentRemove 长按「最近玩过」里的卡片时，请求移除该游戏
  */
 @Composable
 fun GameListScreen(
@@ -87,7 +92,9 @@ fun GameListScreen(
     recentIds: List<String>,
     onGameClick: (GameItem) -> Unit,
     onImportClick: () -> Unit,
-    onStatsClick: () -> Unit
+    onStatsClick: () -> Unit,
+    onSettingsClick: () -> Unit,
+    onRecentRemove: (GameItem) -> Unit
 ) {
     var query by rememberSaveable { mutableStateOf("") }
     var category by rememberSaveable { mutableStateOf(GameCategories.ALL) }
@@ -140,7 +147,8 @@ fun GameListScreen(
             Header(
                 gameCount = games.size,
                 onImportClick = onImportClick,
-                onStatsClick = onStatsClick
+                onStatsClick = onStatsClick,
+                onSettingsClick = onSettingsClick
             )
 
             SearchField(query = query, onQueryChange = { query = it })
@@ -148,6 +156,16 @@ fun GameListScreen(
             Spacer(modifier = Modifier.height(12.dp))
 
             CategoryRow(selected = category, onSelect = { category = it })
+
+            // 最近玩过分类给出长按提示，其他分类不显示
+            if (category == GameCategories.RECENT) {
+                Text(
+                    text = "长按卡片可从「最近玩过」中移除",
+                    modifier = Modifier.padding(start = 18.dp, top = 8.dp),
+                    fontSize = 11.sp,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
 
             Spacer(modifier = Modifier.height(10.dp))
 
@@ -166,7 +184,16 @@ fun GameListScreen(
                         verticalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
                         items(filtered, key = { it.id }) { game ->
-                            GameCard(game = game, onClick = { onGameClick(game) })
+                            GameCard(
+                                game = game,
+                                onClick = { onGameClick(game) },
+                                // 只有「最近玩过」分类支持长按移除
+                                onLongClick = if (category == GameCategories.RECENT) {
+                                    { onRecentRemove(game) }
+                                } else {
+                                    null
+                                }
+                            )
                         }
                     }
 
@@ -191,12 +218,14 @@ fun GameListScreen(
  * @param gameCount 游戏总数
  * @param onImportClick 导入按钮回调
  * @param onStatsClick 游玩统计按钮回调
+ * @param onSettingsClick 手柄设置按钮回调
  */
 @Composable
 private fun Header(
     gameCount: Int,
     onImportClick: () -> Unit,
-    onStatsClick: () -> Unit
+    onStatsClick: () -> Unit,
+    onSettingsClick: () -> Unit
 ) {
     Row(
         modifier = Modifier
@@ -227,6 +256,24 @@ private fun Header(
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
         }
+
+        // 手柄设置：深色圆底
+        Box(
+            modifier = Modifier
+                .size(42.dp)
+                .clip(CircleShape)
+                .background(MaterialTheme.colorScheme.surface)
+                .clickable(onClick = onSettingsClick),
+            contentAlignment = Alignment.Center
+        ) {
+            Icon(
+                imageVector = Icons.Default.Settings,
+                contentDescription = "手柄设置",
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.size(21.dp)
+            )
+        }
+        Spacer(modifier = Modifier.width(10.dp))
 
         // 统计按钮：深色圆底
         Box(
@@ -344,9 +391,14 @@ private fun CategoryRow(selected: String, onSelect: (String) -> Unit) {
  *
  * @param game 游戏数据
  * @param onClick 点击回调
+ * @param onLongClick 长按回调；为 null 时不响应长按
  */
 @Composable
-private fun GameCard(game: GameItem, onClick: () -> Unit) {
+private fun GameCard(
+    game: GameItem,
+    onClick: () -> Unit,
+    onLongClick: (() -> Unit)? = null
+) {
     val accent = categoryColor(game.category, game.isImported)
     val interactionSource = remember { MutableInteractionSource() }
     val pressed by interactionSource.collectIsPressedAsState()
@@ -363,10 +415,11 @@ private fun GameCard(game: GameItem, onClick: () -> Unit) {
             }
             .clip(RoundedCornerShape(16.dp))
             .background(MaterialTheme.colorScheme.surface)
-            .clickable(
+            .combinedClickable(
                 interactionSource = interactionSource,
                 indication = null,
-                onClick = onClick
+                onClick = onClick,
+                onLongClick = onLongClick
             )
     ) {
         // 封面区：没有真实封面图，用分类色渐变 + 首字代替

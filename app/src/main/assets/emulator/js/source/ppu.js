@@ -1516,14 +1516,38 @@ JSNES.PPU.prototype = {
             state.nameTable[i] = this.nameTable[i].toJSON();
         }
         
-        state.ptTile = [];
-        for (i = 0; i < this.ptTile.length; i++) {
-            state.ptTile[i] = this.ptTile[i].toJSON();
-        }
-        
+        // ptTile 不再写入存档：它可以从 vramMem 完整重建，
+        // 存下来既占空间，又容易和 ROM 缓存产生共享引用问题。
         return state;
     },
     
+    /**
+     * 用当前 vramMem 中的 CHR 数据重建 512 个图案表 tile。
+     *
+     * 为什么不在读档时直接把存档里的 ptTile 写回现有对象：
+     * ptTile 里的元素有可能是 rom.vromTile 的共享引用（loadVromBank 直接
+     * 把 ROM 里的 tile 对象塞进来）。如果直接改这些对象的 pix，就会把
+     * ROM 缓存也改掉，之后游戏切换 CHR 银行时就会显示上一个银行的图案，
+     * 表现为人物/背景建模错乱。
+     *
+     * 这里改成新建 Tile 对象，并按 vramMem 重新解码，既不会污染 ROM 缓存，
+     * 也能顺带修复旧版本存档里已经不一致的 ptTile 数据。
+     */
+    rebuildPatternTables: function() {
+        for (var i = 0; i < 512; i++) {
+            var address = i * 16;
+            var tile = new JSNES.PPU.Tile();
+            for (var y = 0; y < 8; y++) {
+                tile.setScanline(
+                    y,
+                    this.vramMem[address + y],
+                    this.vramMem[address + y + 8]
+                );
+            }
+            this.ptTile[i] = tile;
+        }
+    },
+
     fromJSON: function(state) {
         var i;
         
@@ -1533,9 +1557,9 @@ JSNES.PPU.prototype = {
             this.nameTable[i].fromJSON(state.nameTable[i]);
         }
         
-        for (i = 0; i < this.ptTile.length; i++) {
-            this.ptTile[i].fromJSON(state.ptTile[i]);
-        }
+        // 不再把 state.ptTile 写回现有对象，改为从恢复后的 vramMem 重建，
+        // 避免修改与 ROM 共享的 tile 对象导致后续画面错乱。
+        this.rebuildPatternTables();
         
         // Sprite data:
         for (i = 0; i < this.spriteMem.length; i++) {

@@ -51,8 +51,37 @@ object RecentGamesRepository {
         current.remove(gameId)
         current.add(0, gameId)
 
+        save(context, current)
+    }
+
+    /**
+     * 把某个游戏从「最近玩过」里移除。
+     *
+     * 只影响最近记录，不会删除游戏本身，也不会清掉存档和游玩统计。
+     *
+     * @param context 应用上下文
+     * @param gameId 要移除的游戏 id
+     * @return 确实移除了返回 true；原本就不在列表里返回 false
+     */
+    fun remove(context: Context, gameId: String): Boolean {
+        if (gameId.isBlank()) return false
+        val current = load(context).toMutableList()
+        val removed = current.remove(gameId)
+        if (removed) {
+            save(context, current)
+        }
+        return removed
+    }
+
+    /**
+     * 把 id 列表写回 SharedPreferences。
+     *
+     * @param context 应用上下文
+     * @param ids 要保存的 id 列表
+     */
+    private fun save(context: Context, ids: List<String>) {
         val array = JSONArray()
-        current.forEach { array.put(it) }
+        ids.forEach { array.put(it) }
         context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             .edit()
             .putString(KEY_IDS, array.toString())
